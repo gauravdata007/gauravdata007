@@ -38,27 +38,48 @@ I turn finance and project data into dashboards that show leaders where cost, sc
 
 **BI and visualisation**<br/>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/DAX_·_Power_Query-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/Power_BI_Service-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/DAX_%C2%B7_Power_Query_M-555555?style=flat-square"/>
 <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel_%C2%B7_financial_models_%C2%B7_what--if-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/PowerPoint_leadership_decks-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white"/>
 
 **Data and SQL**<br/>
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/ETL_·_Dataflows-555555?style=flat-square"/>
-<img src="https://img.shields.io/badge/Star_Schema_·_RLS-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/MySQL_Workbench_%C2%B7_ER_diagrams-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/ETL_%C2%B7_Dataflows-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/Star_Schema_%C2%B7_RLS-555555?style=flat-square"/>
 
 **Python and analytics**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/seaborn-4C72B0?style=flat-square"/>
+<img src="https://img.shields.io/badge/statsmodels-4051B5?style=flat-square"/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_S3_·_EMR-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS_S3_%C2%B7_EMR_%C2%B7_Lambda-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+
+**Automation and ways of working**<br/>
+<img src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white"/>
+<img src="https://img.shields.io/badge/SharePoint-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Agile_%C2%B7_Scrum_%C2%B7_user_stories-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/Requirements_and_UAT-555555?style=flat-square"/>
+
+**Finance and project controls**<br/>
+<img src="https://img.shields.io/badge/Budgeting_and_forecasting-0A66C2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Variance_analysis_%C2%B7_P%26L-0A66C2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Earned_value_%C2%B7_SPI_%C2%B7_CPI_%C2%B7_EAC-0A66C2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cost_allocation_%C2%B7_reconciliations-0A66C2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hypothesis_testing-0A66C2?style=flat-square"/>
 
 **AI in my workflow**<br/>
 <img src="https://img.shields.io/badge/Copilot_in_Power_BI-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
 <img src="https://img.shields.io/badge/Prompt_templates_for_BI-555555?style=flat-square"/>
 
 ### 🚀 Featured projects
