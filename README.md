@@ -86,8 +86,7 @@ I turn finance and project data into dashboards that show leaders where cost, sc
 
 | Project | Tools | Business question |
 | --- | --- | --- |
-| [USDT Expansion Dashboard](https://github.com/gauravdata007/USDT-Expansion-Dashboard) |
-Power BI, DAX, Python | Where is USDT supply growing, is it gaining market share, and what has Tether announced in investments and partnerships? |
+| [USDT Expansion Dashboard](https://github.com/gauravdata007/USDT-Expansion-Dashboard) |Power BI, DAX, Python | Where is USDT supply growing, is it gaining market share, and what has Tether announced in investments and partnerships? |
 | [E-Commerce Sales Dashboard](https://github.com/gauravdata007/E-Commerce-Store-Analysis) | Power BI | Which categories drive profit, not just volume, and where does profit leak by month? |
 | [RSVP Movies: SQL Case Study](https://github.com/gauravdata007/SQL-RSVP-Movies-Case-Study) | SQL | What should a production house make next for a global release, based on IMDb data? |
 | [Finance and Risk Analytics Capstone](https://github.com/gauravdata007/Capstone-Project-DA-track) | Python, Tableau | Which investment portfolio fits each of two investors' goals and risk appetite? |
